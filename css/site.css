@@ -444,7 +444,7 @@ a.card:hover .ph img{transform:scale(1.05)}
   .big-tel b{font-size:28px}
   .ft{padding-bottom:110px}
   .ft nav{grid-template-columns:repeat(2,auto)}
-  .fbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
+  .fbar{display:grid;grid-template-columns:1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -6px 20px rgba(0,0,0,.12)}
   .fbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:64px;font-weight:900;font-size:16.5px;color:#fff}
   .fbar a svg{width:22px;height:22px}
   .fbar .t{background:var(--orange)}.fbar .l{background:var(--line-green)}

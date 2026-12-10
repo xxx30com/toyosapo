@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+JP:wght@400;500;600&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/web.css?v=20261101">
+  <link rel="stylesheet" href="css/web.css?v=20261210">
   <script src="https://rondo.ai-hisho-worker.workers.dev/heat.js" data-page="web" defer></script>
 </head>
 <body>
@@ -375,7 +375,7 @@
       <h2 class="ttl">ご依頼の流れ</h2>
     </div>
     <ol class="flow">
-      <li class="rv"><span class="num">1</span><h3>ご相談</h3><p>LINEかお電話で。「まだ考えているところ」の段階でもかまいません。</p></li>
+      <li class="rv"><span class="num">1</span><h3>ご相談</h3><p>LINEで。「まだ考えているところ」の段階でもかまいません。</p></li>
       <li class="rv"><span class="num">2</span><h3>お打ち合わせ</h3><p>お店のこと、載せたいことをうかがい、合うプランをご案内します。</p></li>
       <li class="rv"><span class="num">3</span><h3>制作</h3><p>写真やメニューをLINEで送っていただき、こちらで形にします。仕上がりはご確認いただいてから公開します。</p></li>
       <li class="rv"><span class="num">4</span><h3>公開</h3><p>ドメインの取得からサーバーの設定まで、こちらで済ませます。</p></li>
@@ -433,9 +433,8 @@
     <p class="lead rv">見本を見て気になったこと、ご予算のこと。<br>どんなことでも、LINEでお気軽にどうぞ。</p>
     <div class="btns rv">
       <a href="https://lin.ee/s2UKpeO" class="btn btn-gold" data-rondo-cta><svg><use href="#i-line"/></svg>LINEで相談する</a>
-      <a href="#" data-tel class="btn btn-ghost" data-rondo-cta><svg><use href="#i-tel"/></svg><span class="js-tel-num"></span></a>
     </div>
-    <p class="hours rv">電話受付 9:00〜17:00 ／ LINEは24時間受付</p>
+    <p class="hours rv">LINEは24時間受付</p>
   </div>
 </section>
 </main>
@@ -455,7 +454,7 @@
   </div>
 </footer>
 
-<div class="w-fbar" data-rondo-click-sec="cta-bar"><a href="#" data-tel class="t" data-rondo-cta><svg><use href="#i-tel"/></svg>電話する</a><a href="https://lin.ee/s2UKpeO" class="l" data-rondo-cta><svg><use href="#i-line"/></svg>LINEで相談</a></div>
+<div class="w-fbar" data-rondo-click-sec="cta-bar"><a href="https://lin.ee/s2UKpeO" class="l" data-rondo-cta><svg><use href="#i-line"/></svg>LINEで相談</a></div>
 
 <script>
 // ヘッダー：スクロールしたら背景をつける／スマホのメニュー開閉
@@ -481,6 +480,5 @@
   els.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 0.08 + 's'; io.observe(el); });
 })();
 </script>
-<script src="js/contact.js" defer></script>
 </body>
 </html>
