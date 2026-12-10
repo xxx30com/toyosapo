@@ -344,6 +344,7 @@ a.card:hover .ph img{transform:scale(1.05)}
 .cta-band h2{font-size:clamp(27px,3.6vw,44px);font-weight:900;line-height:1.45}
 .cta-band p{margin:14px 0 34px;opacity:.95;font-weight:500}
 .cta-band .row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.cta-band p.cta-note{color:#fff;margin:26px 0 0;font-size:15px;font-weight:700;opacity:.92}
 .big-tel{display:flex;flex-direction:column;align-items:center;background:#fff;color:var(--ink);border-radius:18px;padding:16px 34px;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:transform .15s}
 .big-tel:hover{transform:translateY(-2px)}
 .big-tel small{font-size:13.5px;font-weight:700;color:var(--sub)}
