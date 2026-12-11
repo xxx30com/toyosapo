@@ -1,5 +1,5 @@
 // とよサポ 問い合わせフォーム（2026-12-11）
-// 送り先は AI秘書の Worker。受け取った内容は閣下の LINE に届く（お客様へのメールは送らない）
+// 送り先は AI秘書の Worker。受け取った内容は代表の LINE に届く（お客様へのメールは送らない）
 (function () {
   var API = window.TSC_API || 'https://ai-hisho.ai-hisho-worker.workers.dev/toyosapo/contact';
   var form = document.getElementById('cform');
