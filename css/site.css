@@ -365,6 +365,7 @@ a.card:hover .ph img{transform:scale(1.05)}
 .form .req{font-size:12px;background:var(--orange);color:#fff;border-radius:6px;padding:1px 8px;margin-left:8px;vertical-align:2px}
 
 /* ---------- 問い合わせフォーム（contact.html 2026-12-11） ---------- */
+.tel-off{display:inline-block;margin-top:4px;padding:10px 20px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:14.5px;font-weight:500;color:var(--sub);line-height:1.8}
 .contact-sec{padding:56px 0 90px}
 .cform{max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:38px 36px;box-shadow:var(--shadow)}
 .cf-row{margin:0 0 24px;border:0;padding:0;min-width:0}
@@ -475,6 +476,8 @@ a.card:hover .ph img{transform:scale(1.05)}
   .form{padding:28px 20px}
   .big-tel,.big-line,.big-form{width:100%}
   .cform{padding:28px 18px;border-radius:18px}
+  .tel-off{display:block;text-align:left;font-size:14px;padding:10px 14px}
+  .tel-off br{display:none}
   .contact-sec{padding:32px 0 60px}
   .big-tel b{font-size:28px}
   .ft{padding-bottom:110px}
