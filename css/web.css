@@ -65,19 +65,20 @@ svg.ic{width:1em;height:1em;flex:none}
 /* ---------- ヘッダー ---------- */
 .w-hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s var(--ease),border-color .4s var(--ease);border-bottom:1px solid transparent}
 .w-hd.scrolled{background:rgba(12,15,18,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line-n)}
-.w-hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;height:88px;width:min(1360px,100% - 48px)}
+.w-hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:88px;width:min(1440px,100% - 48px)}
+.w-hd .wrap > *{flex-shrink:0}
 .w-logo{display:flex;align-items:center;gap:14px;color:var(--on-night)}
 .mono{width:46px;height:46px;flex:none;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--en);font-size:24px;font-weight:500;color:var(--gold-l);position:relative}
 .mono::after{content:"";position:absolute;inset:4px;border:1px solid rgba(220,195,150,.35)}
-.w-logo b{display:block;font-family:var(--en);font-size:20px;font-weight:600;letter-spacing:.36em;line-height:1.2}
+.w-logo b{display:block;font-family:var(--en);font-size:20px;font-weight:600;letter-spacing:.3em;line-height:1.2;white-space:nowrap}
 .w-logo small{display:block;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.22em;color:var(--on-night-2);margin-top:4px}
-.w-nav{display:flex;align-items:center;gap:6px}
-.w-nav a{display:flex;flex-direction:column;align-items:center;padding:8px 14px;color:var(--on-night);line-height:1.4;transition:color .3s}
-.w-nav a span{font-family:var(--en);font-size:11px;letter-spacing:.26em;color:var(--gold-l);text-transform:uppercase}
-.w-nav a b{font-family:var(--sans);font-size:13.5px;font-weight:500;letter-spacing:.12em}
+.w-nav{display:flex;align-items:center;gap:0}
+.w-nav a{display:flex;flex-direction:column;align-items:center;padding:8px 10px;white-space:nowrap;color:var(--on-night);line-height:1.4;transition:color .3s}
+.w-nav a span{font-family:var(--en);font-size:11px;letter-spacing:.2em;color:var(--gold-l);text-transform:uppercase}
+.w-nav a b{font-family:var(--sans);font-size:13.5px;font-weight:500;letter-spacing:.08em}
 .w-nav a:hover b{color:var(--gold-l)}
-.w-nav .back{margin-left:10px;padding-left:22px;border-left:1px solid var(--line-n)}
-.w-hd .btn{min-height:46px;padding:0 22px;font-size:13.5px}
+.w-nav .back{margin-left:6px;padding-left:14px;border-left:1px solid var(--line-n)}
+.w-hd .btn{min-height:46px;padding:0 22px;font-size:13.5px;white-space:nowrap}
 .w-menu{display:none;width:48px;height:48px;border:1px solid var(--line-n);background:none;position:relative;cursor:pointer}
 .w-menu i{position:absolute;left:13px;right:13px;height:1px;background:var(--gold-l);transition:transform .3s,opacity .3s}
 .w-menu i:nth-child(1){top:18px}.w-menu i:nth-child(2){top:24px}.w-menu i:nth-child(3){top:30px}
@@ -302,13 +303,17 @@ svg.ic{width:1em;height:1em;flex:none}
 }
 
 /* ---------- レスポンシブ ---------- */
-@media (max-width:1180px){
+/* 上部メニューが1行に収まらない幅ではメニューを畳む（2026-12-11：8項目で約1360px必要） */
+@media (max-width:1380px){
   .w-nav{display:none}
-  .w-nav.open{display:flex;flex-direction:column;align-items:stretch;gap:0;position:fixed;inset:88px 0 0;background:rgba(12,15,18,.98);padding:20px 24px 40px;overflow-y:auto}
+  /* 下へ動かした後はヘッダーのぼかし（backdrop-filter）が fixed の基準になるため、高さを画面から決める */
+  .w-nav.open{display:flex;flex-direction:column;align-items:stretch;gap:0;position:fixed;inset:88px 0 auto;height:calc(100vh - 88px);height:calc(100dvh - 88px);background:rgba(12,15,18,.98);padding:20px 24px 40px;overflow-y:auto}
   .w-nav.open a{flex-direction:row;justify-content:space-between;align-items:baseline;padding:20px 6px;border-bottom:1px solid var(--line-n)}
   .w-nav.open a b{font-size:17px}
   .w-nav.open .back{margin:0;padding-left:6px;border-left:0}
   .w-menu{display:block}
+}
+@media (max-width:1180px){
   .svc-grid{grid-template-columns:repeat(2,1fr)}
   .flow{grid-template-columns:repeat(3,1fr);row-gap:56px}
   .flow::before{display:none}
@@ -334,7 +339,7 @@ svg.ic{width:1em;height:1em;flex:none}
   .wrap,.narrow{width:calc(100% - 40px)}
   .w-hd .wrap{height:72px;width:calc(100% - 32px)}
   .w-hd .btn{display:none}
-  .w-nav.open{inset:72px 0 0}
+  .w-nav.open{inset:72px 0 auto;height:calc(100vh - 72px);height:calc(100dvh - 72px)}
   .mono{width:40px;height:40px;font-size:21px}
   .w-logo b{font-size:17px;letter-spacing:.28em}
   .frame-line{inset:12px}
