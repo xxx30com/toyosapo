@@ -375,7 +375,7 @@ svg.ic{width:1em;height:1em;flex:none}
   .w-cta .btn{width:100%}
   .w-ft{padding-bottom:110px}
   .w-ft nav{grid-template-columns:1fr 1fr;gap:12px 20px}
-  .w-fbar{display:grid;grid-template-columns:1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(12,15,18,.96);border-top:1px solid var(--gold);padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .w-fbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(12,15,18,.96);border-top:1px solid var(--gold);padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:10px}
   .w-fbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:.1em}
   .w-fbar svg{width:18px;height:18px}
   .w-fbar .t{border:1px solid var(--gold-l);color:var(--on-night)}
